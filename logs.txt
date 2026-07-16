@@ -1,0 +1,22 @@
+⚠️ Ошибка проверки прокси
+
+HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)'))))
+
+🕒 16.07.2026 16:41:08
+🟢 Первый запуск
+
+🌐 IP: 128.71.150.201
+
+🕒 16.07.2026 16:41:44
+🟢 IP не изменился
+
+🌐 IP: 128.71.150.201
+
+🕒 16.07.2026 16:46:47
+🟢 IP не изменился
+
+🌐 IP: 128.71.150.201
+
+🕒 16.07.2026 16:51:49
+[16.07.2026 17:44:33] ��������� ��������
+[16.07.2026 17:49:45] Failed https://api.ipify.org: HTTPSConnectionPool(host='api.ipify.org', port=443): Read timed out. (read timeout=10)
